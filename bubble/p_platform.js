@@ -79,6 +79,8 @@
       B.Ghost('HR Reject', 'Reject', { h: 34, fs: 12, pad: [0, 12, 0, 12], fc: 'red', hide: true, when: [[chain(cell(), 'status_option_homestatus', X.ne(hs('Rejected'))), { show: 1 }]] }),
       B.Ghost('HR Pending', 'Back to pending', { h: 34, fs: 12, pad: [0, 12, 0, 12], hide: true, when: [[chain(cell(), 'status_option_homestatus', X.ne(hs('Pending'))), { show: 1 }]] }),
       B.Ghost('HR Managers', 'Managers', { h: 34, fs: 12, pad: [0, 12, 0, 12], fc: 'primaryteal' }),
+      // Hidden shortcut for the bootstrap platform admin: open this home's admin view.
+      B.Ghost('HR Manage', '↗', { h: 34, fs: 13, fc: 'mutedtext', bg: 'white', pad: [0, 8, 0, 8], p: { border_width: 0 }, hide: true, when: [[chain(CU('email'), X.eq('xixianteoh@gmail.com')), { show: 1 }]] }),
     ]),
   ]), 'home');
   const homesTab = B.G('Homes Tab', { col: 1, gap: 18, hide: true, when: [[isTab('homes'), { show: 1 }]] }, [
@@ -235,6 +237,7 @@
       wf('Homes approve W9', { type: 'ButtonClicked', el: 'HR Approve' }, approve(cell)),
       wf('Homes open reject', { type: 'ButtonClicked', el: 'HR Reject' }, openReject),
       wf('Homes back to pending', { type: 'ButtonClicked', el: 'HR Pending' }, toPending(cell)),
+      wf('Manage as home admin', { type: 'ButtonClicked', el: 'HR Manage' }, [A.change(CU(), { role_option_role: OV('role', 'homeAdmin'), home_custom_home: cell() }), A.go('admin')]),
       wf('Open managers', { type: 'ButtonClicked', el: 'HR Managers' }, [A.display('Managers Popup', cell()), A.show('Managers Popup')]),
       wf('Close reject', { type: 'ButtonClicked', el: 'Rj Head Close' }, [A.hide('Reject Popup')]),
       wf('Cancel reject', { type: 'ButtonClicked', el: 'Rj Cancel' }, [A.hide('Reject Popup')]),

@@ -14,11 +14,12 @@
 
   // ---------- shared admin shell (also used by the platform page) ----------
   function adminShell(cfg) {
-    const { prefix, subtitle, nav, content, popups } = cfg;
+    const { prefix, subtitle, nav, content, popups, sideExtra = [], phoneExtra = [] } = cfg;
     const navBtn = (n) => B.Ghost(prefix + ' Nav ' + n.label, n.icon + '   ' + n.label, { full: true, ha: 'stretch', h: 42, fs: 14, fwt: 600, bg: 'white', fc: 'textink', p: { border_width: 0, font_alignment: 'left', padding_left: 14 }, when: [[n.on(), { bg: 'teallight', fc: 'primaryteal' }]] });
     const sidebar = B.G(prefix + ' Sidebar', { col: 1, gap: 6, w: 240, bg: 'white', border: [1, 'lines'], pad: [24, 16, 20, 16], fh: false, p: { min_height_css: '100vh' }, when: [mob({ p: { is_visible: false } })], collapse: 1 }, [
       B.T(prefix + ' Logo', '[color=#0E7C6B]Care[/color][color=#E8833A]Bridge[/color]', { fs: 22, fwt: 800 }),
       B.Sm(prefix + ' Subtitle', subtitle, { fs: 12 }),
+      ...sideExtra,
       B.G(prefix + ' Nav Gap', { col: 1, h: 16 }),
       ...nav.map(navBtn),
       B.G(prefix + ' Grow', { col: 1, fh: false, p: { min_height_css: '40px' } }),
@@ -30,6 +31,7 @@
     ]);
     const phoneTop = B.G(prefix + ' Phone Header', { row: 1, cva: 'center', pad: [14, 16, 14, 16], bg: 'white', border: [1, 'lines'], hide: true, when: [mob({ show: 1 })] }, [
       B.G(prefix + ' Phone Brand', { col: 1, gap: 1 }, [B.T(prefix + ' Phone Logo', '[color=#0E7C6B]Care[/color][color=#E8833A]Bridge[/color]', { fs: 18, fwt: 800 }), B.Sm(prefix + ' Phone Sub', subtitle, { fs: 11 })]),
+      ...phoneExtra,
       B.Ghost(prefix + ' Phone Logout', 'Log out', { h: 32, fs: 12, fc: 'mutedtext', pad: [0, 12, 0, 12] }),
     ]);
     const tabBtn = (n) => B.Ghost(prefix + ' Tab ' + n.label, n.icon + '\n' + n.label, { full: true, ha: 'stretch', h: 56, fs: 11, fwt: 600, bg: 'white', fc: 'mutedtext', p: { border_width: 0 }, when: [[n.on(), { fc: 'primaryteal' }]] });
@@ -272,16 +274,22 @@
     A.change(H(), { status_option_homestatus: OV('homestatus', 'Pending'), resubmittedat_date: X.NOW() }),
     notify({ torole_option_role: OV('role', 'platformAdmin') }, 'Home asks for review again', TX(H('name_text'), ' updated its details'), '/platform'),
   ];
+  // Hidden shortcut for the bootstrap platform admin: back from a home's admin view to the platform view.
+  const isOwner = () => chain(CU('email'), X.eq('xixianteoh@gmail.com'));
+  const backBtn = (n) => B.Ghost(n, '↩', { h: 26, fs: 12, fc: 'mutedtext', bg: 'white', pad: [0, 6, 0, 6], p: { border_width: 0 }, hide: true, when: [[isOwner(), { show: 1 }]] });
+  const toPlatform = [A.change(CU(), { role_option_role: OV('role', 'platformAdmin'), home_custom_home: null }), A.go('platform', null, { tab: 'homes' })];
   const isManager = () => chain(CU('role_option_role'), X.eq(OV('role', 'homeAdmin')));
 
   window.PAGE = {
     name: 'admin',
-    elements: adminShell({ prefix: 'A', subtitle: TX(H('name_text')), nav: NAV, content: [...statusNotes, dash, wishTab, pledgeTab, profileTab], popups: [addPop, editPop, recvPop] }),
+    elements: adminShell({ prefix: 'A', subtitle: TX(H('name_text')), sideExtra: [backBtn('A Back Platform')], phoneExtra: [backBtn('A Phone Back Platform')], nav: NAV, content: [...statusNotes, dash, wishTab, pledgeTab, profileTab], popups: [addPop, editPop, recvPop] }),
     workflows: [
       wf('Needs login', { type: 'PageLoaded', cond: CU('not_logged_in') }, [A.go('login', null, { mode: 'login' })]),
       wf('Not a manager', { type: 'PageLoaded', cond: and(CU('logged_in'), chain(CU('role_option_role'), X.ne(OV('role', 'homeAdmin')))) }, [A.go('index')]),
       ...NAV.flatMap((n) => [wf('Nav ' + n.label, { type: 'ButtonClicked', el: 'A Nav ' + n.label }, [go(n.tab)]), wf('Tab ' + n.label, { type: 'ButtonClicked', el: 'A Tab ' + n.label }, [go(n.tab)])]),
       wf('Log out', { type: 'ButtonClicked', el: 'A Logout' }, [A.logout(), A.go('index')]),
+      wf('Back to platform', { type: 'ButtonClicked', el: 'A Back Platform' }, toPlatform),
+      wf('Back to platform phone', { type: 'ButtonClicked', el: 'A Phone Back Platform' }, toPlatform),
       wf('Log out phone', { type: 'ButtonClicked', el: 'A Phone Logout' }, [A.logout(), A.go('index')]),
       wf('Edit details', { type: 'ButtonClicked', el: 'Edit Details Button' }, [go('profile')]),
       wf('Ask review W11', { type: 'ButtonClicked', el: 'Ask Review Button' }, W11),
