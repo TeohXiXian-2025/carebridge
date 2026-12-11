@@ -56,7 +56,7 @@
   });
 
   // Category code chip (44px teal-light square)
-  const CAT = { 'Packaged food': ['rgba(253,240,222,1)', 'rgba(184,104,26,1)'], Hygiene: ['rgba(227,238,251,1)', 'rgba(47,109,181,1)'], 'Medical supplies': ['rgba(251,228,228,1)', 'rgba(194,59,59,1)'], Clothing: ['rgba(226,244,232,1)', 'rgba(46,138,80,1)'], Education: ['rgba(237,230,250,1)', 'rgba(106,72,181,1)'] };
+  const CAT = { 'Packaged food': ['rgba(253,240,222,1)', 'rgba(184,104,26,1)'], Hygiene: ['rgba(227,238,251,1)', 'rgba(47,109,181,1)'], 'Medical supplies': ['rgba(251,228,228,1)', 'rgba(194,59,59,1)'], Clothing: ['rgba(226,244,232,1)', 'rgba(46,138,80,1)'], Education: ['rgba(237,230,250,1)', 'rgba(106,72,181,1)'], 'Household & equipment': ['rgba(238,241,242,1)', 'rgba(74,90,99,1)'] };
   const chip = (name, base, size = 40) => B.G(name, { w: size, h: size, r: 12, bg: 'teallight', col: 1, cva: 'center', when: Object.entries(CAT).map(([c, v]) => [chain(base(), 'category_option_category', X.eq(OV('category', c))), { bg: v[0] }]) }, [
     B.T(name + ' Code', TX(chain(base(), 'category_option_category', 'code')), { fs: 11, fwt: 800, fc: 'primaryteal', ta: 'center', fw: true, ha: 'center', when: Object.entries(CAT).map(([c, v]) => [chain(base(), 'category_option_category', X.eq(OV('category', c))), { fc: v[1] }]) }),
   ]);

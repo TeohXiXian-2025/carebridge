@@ -1,7 +1,7 @@
 export type Role = 'donor' | 'homeAdmin' | 'platformAdmin';
 export type HomeType = 'Children' | 'Elderly';
 export type HomeStatus = 'Pending' | 'Approved' | 'Rejected';
-export type Category = 'FOOD' | 'HYG' | 'MED' | 'CLO' | 'EDU';
+export type Category = 'FOOD' | 'HYG' | 'MED' | 'CLO' | 'EDU' | 'HOU';
 export type Priority = 'High' | 'Medium' | 'Low';
 export type ItemStatus = 'Open' | 'Partially pledged' | 'Fully pledged' | 'Fulfilled' | 'Paused';
 export type PledgeStatus = 'Pending' | 'Accepted' | 'Declined' | 'Received' | 'Cancelled';
@@ -13,6 +13,7 @@ export const CATEGORIES: { code: Category; label: string }[] = [
   { code: 'MED', label: 'Medical supplies' },
   { code: 'CLO', label: 'Clothing' },
   { code: 'EDU', label: 'Education' },
+  { code: 'HOU', label: 'Household & equipment' },
 ];
 export const categoryLabel = (c: Category) => CATEGORIES.find((x) => x.code === c)?.label ?? c;
 

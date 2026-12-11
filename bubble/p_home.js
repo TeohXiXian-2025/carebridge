@@ -8,7 +8,7 @@
   const and = (a, b) => chain(a, X.and(b));
   const openSt = () => X.list(OV('itemstatus', 'Open'), OV('itemstatus', 'Partially pledged'));
   const isOpen = (base) => chain(chain(base(), 'status_option_itemstatus', X.eq(OV('itemstatus', 'Open'))), X.or(chain(base(), 'status_option_itemstatus', X.eq(OV('itemstatus', 'Partially pledged')))));
-  const CATS = [['All', ''], ['Packaged food', 'Packaged food'], ['Hygiene', 'Hygiene'], ['Medical supplies', 'Medical supplies'], ['Clothing', 'Clothing'], ['Education', 'Education']];
+  const CATS = [['All', ''], ['Packaged food', 'Packaged food'], ['Hygiene', 'Hygiene'], ['Medical supplies', 'Medical supplies'], ['Clothing', 'Clothing'], ['Education', 'Education'], ['Household & equipment', 'Household & equipment']];
   const catParam = () => URL('cat', 'option.category');
 
   const visibleItems = () => { const s = S('wishlistitem', [['home_custom_home', PI()], ['status_option_itemstatus', X.list(OV('itemstatus', 'Open'), OV('itemstatus', 'Partially pledged'), OV('itemstatus', 'Fully pledged')), 'in'], ['category_option_category', catParam()]]); s.properties.ignore_empty_constraints = true; return s; };

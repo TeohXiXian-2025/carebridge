@@ -27,7 +27,7 @@ A welfare home's account fills in the home form right after sign-up, and the hom
 | Role | donor, homeAdmin, platformAdmin |
 | HomeType | Children, Elderly |
 | Area | Cheras, Petaling Jaya, Klang, Shah Alam, Kajang, Subang Jaya, Kuala Lumpur, Other |
-| Category | Packaged food (FOOD), Hygiene (HYG), Medical supplies (MED), Clothing (CLO), Education (EDU) |
+| Category | Packaged food (FOOD), Hygiene (HYG), Medical supplies (MED), Clothing (CLO), Education (EDU), Household & equipment (HOU) |
 | Priority | High, Medium, Low |
 | ItemStatus | Open, Partially pledged, Fully pledged, Fulfilled, Paused |
 | PledgeStatus | Pending, Accepted, Declined, Received, Cancelled |

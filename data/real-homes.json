@@ -1,0 +1,704 @@
+{
+ "source": "Each home's own website, read 11 Dec 2026. Quantities and priorities are placeholders (the sites list items only).",
+ "homes": [
+  {
+   "key": "iq70plus",
+   "name": "IQ70Plus (IQ70+)",
+   "type": "Children",
+   "area": "Petaling Jaya",
+   "address": "118, Jalan Gasing, Bukit Gasing, 46000 Petaling Jaya, Selangor",
+   "dropoffHours": "Daily, 10am–6pm. Please call 03-7960 8003 / 018-2947 455 before dropping off.",
+   "about": "A home and care centre in Petaling Jaya for about 70 children with intellectual disabilities, founded in 2012. It gives them a safe, caring and dignified place to live, and also supports low-income families.",
+   "notifyEmail": "info@iq70plus.org",
+   "website": "https://www.iq70plus.org/zh",
+   "items": [
+    {
+     "name": "Rice (白米), 10kg bag",
+     "category": "FOOD",
+     "qtyNeeded": 21,
+     "priority": "High"
+    },
+    {
+     "name": "Cooking oil (食用油), 5kg",
+     "category": "FOOD",
+     "qtyNeeded": 8,
+     "priority": "Medium"
+    },
+    {
+     "name": "Milo (美禄)",
+     "category": "FOOD",
+     "qtyNeeded": 22,
+     "priority": "High"
+    },
+    {
+     "name": "Fresh milk (鲜奶), 1L",
+     "category": "FOOD",
+     "qtyNeeded": 56,
+     "priority": "High"
+    },
+    {
+     "name": "Laundry detergent (洗衣液)",
+     "category": "HYG",
+     "qtyNeeded": 12,
+     "priority": "Medium"
+    },
+    {
+     "name": "Dishwashing liquid (洗碗液)",
+     "category": "HYG",
+     "qtyNeeded": 14,
+     "priority": "Medium"
+    },
+    {
+     "name": "Wet wipes (湿纸巾), pack",
+     "category": "HYG",
+     "qtyNeeded": 29,
+     "priority": "Low"
+    },
+    {
+     "name": "Adult diapers (成人纸尿片), M / L / XL, pack",
+     "category": "HYG",
+     "qtyNeeded": 34,
+     "priority": "Medium"
+    },
+    {
+     "name": "Baby diapers (婴儿纸尿片), M / L / XL / XXL, pack",
+     "category": "HYG",
+     "qtyNeeded": 71,
+     "priority": "Low"
+    }
+   ]
+  },
+  {
+   "key": "soserv",
+   "name": "SoServ Welfare Malaysia (马来西亚999生命连线)",
+   "type": "Children",
+   "area": "Petaling Jaya",
+   "address": "33, Jalan 18/14, Taman Kanagapuram, 46000 Petaling Jaya, Selangor",
+   "dropoffHours": "Daily, 10am–6pm, by appointment. WhatsApp 010-259 5965 or call 03-7772 5959 first.",
+   "about": "Free shelter, special education and rehabilitation for children with physical and intellectual disabilities, including Down syndrome and premature babies, mostly from single-parent and low-income families. It also gives daily goods to poor families and arranges hospice care and funerals for people with no means. Runs on public donations, with no government funding.",
+   "notifyEmail": "info@soserv.org.my",
+   "website": "https://soserv.org.my/?lang=en",
+   "items": [
+    {
+     "name": "Milk powder",
+     "category": "FOOD",
+     "qtyNeeded": 9,
+     "priority": "Medium"
+    },
+    {
+     "name": "Cooking oil",
+     "category": "FOOD",
+     "qtyNeeded": 16,
+     "priority": "Low"
+    },
+    {
+     "name": "Mee hoon",
+     "category": "FOOD",
+     "qtyNeeded": 33,
+     "priority": "High"
+    },
+    {
+     "name": "Instant noodles",
+     "category": "FOOD",
+     "qtyNeeded": 21,
+     "priority": "High"
+    },
+    {
+     "name": "Vegetables",
+     "category": "FOOD",
+     "qtyNeeded": 29,
+     "priority": "High"
+    },
+    {
+     "name": "Biscuits",
+     "category": "FOOD",
+     "qtyNeeded": 27,
+     "priority": "Low"
+    },
+    {
+     "name": "Bread",
+     "category": "FOOD",
+     "qtyNeeded": 23,
+     "priority": "Medium"
+    },
+    {
+     "name": "Chicken",
+     "category": "FOOD",
+     "qtyNeeded": 21,
+     "priority": "High"
+    },
+    {
+     "name": "Fish",
+     "category": "FOOD",
+     "qtyNeeded": 13,
+     "priority": "Medium"
+    },
+    {
+     "name": "Fish balls",
+     "category": "FOOD",
+     "qtyNeeded": 21,
+     "priority": "High"
+    },
+    {
+     "name": "Low-fat milk",
+     "category": "FOOD",
+     "qtyNeeded": 34,
+     "priority": "Medium"
+    },
+    {
+     "name": "Milo",
+     "category": "FOOD",
+     "qtyNeeded": 14,
+     "priority": "High"
+    },
+    {
+     "name": "Cereal",
+     "category": "FOOD",
+     "qtyNeeded": 11,
+     "priority": "High"
+    },
+    {
+     "name": "Eggs (tray of 30)",
+     "category": "FOOD",
+     "qtyNeeded": 13,
+     "priority": "Low"
+    },
+    {
+     "name": "Ginger",
+     "category": "FOOD",
+     "qtyNeeded": 11,
+     "priority": "Medium"
+    },
+    {
+     "name": "Onions",
+     "category": "FOOD",
+     "qtyNeeded": 9,
+     "priority": "Low"
+    },
+    {
+     "name": "Garlic",
+     "category": "FOOD",
+     "qtyNeeded": 6,
+     "priority": "Medium"
+    },
+    {
+     "name": "Soy sauce",
+     "category": "FOOD",
+     "qtyNeeded": 7,
+     "priority": "Medium"
+    },
+    {
+     "name": "Salt",
+     "category": "FOOD",
+     "qtyNeeded": 3,
+     "priority": "Medium"
+    },
+    {
+     "name": "Sugar",
+     "category": "FOOD",
+     "qtyNeeded": 14,
+     "priority": "Medium"
+    },
+    {
+     "name": "Vinegar",
+     "category": "FOOD",
+     "qtyNeeded": 2,
+     "priority": "Medium"
+    },
+    {
+     "name": "Oyster sauce",
+     "category": "FOOD",
+     "qtyNeeded": 7,
+     "priority": "Medium"
+    },
+    {
+     "name": "Frozen food",
+     "category": "FOOD",
+     "qtyNeeded": 13,
+     "priority": "Low"
+    },
+    {
+     "name": "Toothpaste",
+     "category": "HYG",
+     "qtyNeeded": 33,
+     "priority": "High"
+    },
+    {
+     "name": "Toothbrush",
+     "category": "HYG",
+     "qtyNeeded": 28,
+     "priority": "Medium"
+    },
+    {
+     "name": "Shampoo",
+     "category": "HYG",
+     "qtyNeeded": 22,
+     "priority": "High"
+    },
+    {
+     "name": "Shower gel",
+     "category": "HYG",
+     "qtyNeeded": 13,
+     "priority": "Low"
+    },
+    {
+     "name": "Detergent powder",
+     "category": "HYG",
+     "qtyNeeded": 13,
+     "priority": "Medium"
+    },
+    {
+     "name": "Dishwashing liquid",
+     "category": "HYG",
+     "qtyNeeded": 11,
+     "priority": "Medium"
+    },
+    {
+     "name": "Cleaning utensils (mop, broom, brush)",
+     "category": "HYG",
+     "qtyNeeded": 6,
+     "priority": "High"
+    },
+    {
+     "name": "Towels",
+     "category": "HOU",
+     "qtyNeeded": 18,
+     "priority": "High"
+    },
+    {
+     "name": "Clothes",
+     "category": "CLO",
+     "qtyNeeded": 48,
+     "priority": "High"
+    },
+    {
+     "name": "Pants",
+     "category": "CLO",
+     "qtyNeeded": 22,
+     "priority": "Low"
+    },
+    {
+     "name": "Garbage bags",
+     "category": "HYG",
+     "qtyNeeded": 12,
+     "priority": "Medium"
+    },
+    {
+     "name": "Feeding bottles",
+     "category": "HOU",
+     "qtyNeeded": 14,
+     "priority": "Low"
+    },
+    {
+     "name": "Adult diapers (M & L), pack",
+     "category": "HYG",
+     "qtyNeeded": 77,
+     "priority": "Medium"
+    },
+    {
+     "name": "Disposable gloves (box)",
+     "category": "MED",
+     "qtyNeeded": 31,
+     "priority": "Medium"
+    },
+    {
+     "name": "Wet tissue, pack",
+     "category": "HYG",
+     "qtyNeeded": 23,
+     "priority": "Low"
+    },
+    {
+     "name": "Toilet paper (roll pack)",
+     "category": "HYG",
+     "qtyNeeded": 28,
+     "priority": "Low"
+    },
+    {
+     "name": "Universal / medicated oil",
+     "category": "MED",
+     "qtyNeeded": 14,
+     "priority": "Low"
+    },
+    {
+     "name": "Mosquito repellent",
+     "category": "HYG",
+     "qtyNeeded": 8,
+     "priority": "Low"
+    },
+    {
+     "name": "Transportation (van for hospital visits)",
+     "category": "HOU",
+     "qtyNeeded": 1,
+     "priority": "Low"
+    },
+    {
+     "name": "Wheelchair",
+     "category": "MED",
+     "qtyNeeded": 5,
+     "priority": "Low"
+    },
+    {
+     "name": "Foldable wheelchair",
+     "category": "MED",
+     "qtyNeeded": 3,
+     "priority": "Medium"
+    },
+    {
+     "name": "Rehabilitation equipment",
+     "category": "MED",
+     "qtyNeeded": 2,
+     "priority": "Low"
+    },
+    {
+     "name": "Hospital bed",
+     "category": "MED",
+     "qtyNeeded": 2,
+     "priority": "High"
+    },
+    {
+     "name": "Iron wardrobe",
+     "category": "HOU",
+     "qtyNeeded": 2,
+     "priority": "High"
+    },
+    {
+     "name": "Single bed mattress & frame",
+     "category": "HOU",
+     "qtyNeeded": 2,
+     "priority": "High"
+    },
+    {
+     "name": "Pillows",
+     "category": "HOU",
+     "qtyNeeded": 16,
+     "priority": "High"
+    },
+    {
+     "name": "Sheets",
+     "category": "HOU",
+     "qtyNeeded": 7,
+     "priority": "High"
+    },
+    {
+     "name": "Bed sheets",
+     "category": "HOU",
+     "qtyNeeded": 24,
+     "priority": "Low"
+    },
+    {
+     "name": "Table & chairs (set)",
+     "category": "HOU",
+     "qtyNeeded": 4,
+     "priority": "High"
+    },
+    {
+     "name": "Lazy chair",
+     "category": "HOU",
+     "qtyNeeded": 1,
+     "priority": "Medium"
+    },
+    {
+     "name": "Water dispenser",
+     "category": "HOU",
+     "qtyNeeded": 1,
+     "priority": "Low"
+    },
+    {
+     "name": "Washing machine",
+     "category": "HOU",
+     "qtyNeeded": 1,
+     "priority": "High"
+    },
+    {
+     "name": "Dryer",
+     "category": "HOU",
+     "qtyNeeded": 2,
+     "priority": "Medium"
+    },
+    {
+     "name": "Toys",
+     "category": "EDU",
+     "qtyNeeded": 17,
+     "priority": "High"
+    },
+    {
+     "name": "Stationery set",
+     "category": "EDU",
+     "qtyNeeded": 18,
+     "priority": "Medium"
+    }
+   ]
+  },
+  {
+   "key": "shelter",
+   "name": "Shelter Home for Children",
+   "type": "Children",
+   "area": "Petaling Jaya",
+   "address": "No. 2, Lorong Timur, 46000 Petaling Jaya, Selangor (HQ)",
+   "dropoffHours": "Mon–Fri, 8.30am–5pm (closed weekends and public holidays). Office: 03-7955 0663.",
+   "about": "Safe, nurturing homes in Petaling Jaya for children aged 4 to 18 who have experienced abuse, neglect or abandonment, with separate boys' and girls' homes. Children get counselling, tuition and support towards independence. A registered welfare organisation since 1981.",
+   "notifyEmail": "office@shelterhome.org",
+   "website": "https://www.shelterhome.org/",
+   "items": [
+    {
+     "name": "Rice (10kg)",
+     "category": "FOOD",
+     "qtyNeeded": 16,
+     "priority": "Low"
+    },
+    {
+     "name": "Cooking oil (5kg)",
+     "category": "FOOD",
+     "qtyNeeded": 14,
+     "priority": "Low"
+    },
+    {
+     "name": "Milk powder (900g / 1.6kg)",
+     "category": "FOOD",
+     "qtyNeeded": 13,
+     "priority": "Medium"
+    },
+    {
+     "name": "Evaporated milk (390g)",
+     "category": "FOOD",
+     "qtyNeeded": 41,
+     "priority": "Low"
+    },
+    {
+     "name": "Luncheon meat (397g), non-halal",
+     "category": "FOOD",
+     "qtyNeeded": 13,
+     "priority": "Medium"
+    },
+    {
+     "name": "Stewed pork slices (397g), non-halal",
+     "category": "FOOD",
+     "qtyNeeded": 28,
+     "priority": "High"
+    },
+    {
+     "name": "Button mushrooms (425g)",
+     "category": "FOOD",
+     "qtyNeeded": 19,
+     "priority": "Low"
+    },
+    {
+     "name": "Mee hoon (400g)",
+     "category": "FOOD",
+     "qtyNeeded": 23,
+     "priority": "Medium"
+    },
+    {
+     "name": "Dry noodles (650g)",
+     "category": "FOOD",
+     "qtyNeeded": 9,
+     "priority": "Medium"
+    },
+    {
+     "name": "Instant noodles",
+     "category": "FOOD",
+     "qtyNeeded": 38,
+     "priority": "Medium"
+    },
+    {
+     "name": "Assorted fruit jam (450g)",
+     "category": "FOOD",
+     "qtyNeeded": 6,
+     "priority": "High"
+    },
+    {
+     "name": "Light soy sauce (500g)",
+     "category": "FOOD",
+     "qtyNeeded": 7,
+     "priority": "Medium"
+    },
+    {
+     "name": "Dark soy sauce (650g)",
+     "category": "FOOD",
+     "qtyNeeded": 3,
+     "priority": "Low"
+    },
+    {
+     "name": "Oyster sauce (765g)",
+     "category": "FOOD",
+     "qtyNeeded": 3,
+     "priority": "Medium"
+    },
+    {
+     "name": "Chili sauce (500g)",
+     "category": "FOOD",
+     "qtyNeeded": 11,
+     "priority": "Medium"
+    },
+    {
+     "name": "Tomato sauce (500g)",
+     "category": "FOOD",
+     "qtyNeeded": 7,
+     "priority": "Low"
+    },
+    {
+     "name": "Sesame oil (500ml)",
+     "category": "FOOD",
+     "qtyNeeded": 4,
+     "priority": "Low"
+    },
+    {
+     "name": "Sardines",
+     "category": "FOOD",
+     "qtyNeeded": 16,
+     "priority": "High"
+    },
+    {
+     "name": "Processed peas (425g)",
+     "category": "FOOD",
+     "qtyNeeded": 13,
+     "priority": "Low"
+    },
+    {
+     "name": "Campbell soup (420g)",
+     "category": "FOOD",
+     "qtyNeeded": 28,
+     "priority": "Low"
+    },
+    {
+     "name": "Spaghetti (500g)",
+     "category": "FOOD",
+     "qtyNeeded": 8,
+     "priority": "Medium"
+    },
+    {
+     "name": "Macaroni (500g)",
+     "category": "FOOD",
+     "qtyNeeded": 14,
+     "priority": "Low"
+    },
+    {
+     "name": "Assorted biscuits (429g)",
+     "category": "FOOD",
+     "qtyNeeded": 18,
+     "priority": "Low"
+    },
+    {
+     "name": "Cream crackers (700g)",
+     "category": "FOOD",
+     "qtyNeeded": 6,
+     "priority": "Low"
+    },
+    {
+     "name": "Milo or chocolate malt drink (2kg)",
+     "category": "FOOD",
+     "qtyNeeded": 12,
+     "priority": "High"
+    },
+    {
+     "name": "Ribena (2L)",
+     "category": "FOOD",
+     "qtyNeeded": 7,
+     "priority": "Medium"
+    },
+    {
+     "name": "Flour (1kg)",
+     "category": "FOOD",
+     "qtyNeeded": 9,
+     "priority": "Low"
+    },
+    {
+     "name": "Chili powder (250g)",
+     "category": "FOOD",
+     "qtyNeeded": 2,
+     "priority": "High"
+    },
+    {
+     "name": "Fish curry powder (250g)",
+     "category": "FOOD",
+     "qtyNeeded": 8,
+     "priority": "Medium"
+    },
+    {
+     "name": "Meat curry powder (250g)",
+     "category": "FOOD",
+     "qtyNeeded": 3,
+     "priority": "Medium"
+    },
+    {
+     "name": "Coconut milk for cooking (500g)",
+     "category": "FOOD",
+     "qtyNeeded": 11,
+     "priority": "High"
+    },
+    {
+     "name": "Floor cleaner",
+     "category": "HYG",
+     "qtyNeeded": 9,
+     "priority": "Medium"
+    },
+    {
+     "name": "Multi-vitamins & vitamin C",
+     "category": "MED",
+     "qtyNeeded": 4,
+     "priority": "Medium"
+    },
+    {
+     "name": "Dishwashing liquid",
+     "category": "HYG",
+     "qtyNeeded": 4,
+     "priority": "Medium"
+    },
+    {
+     "name": "Detergent powder (3kg)",
+     "category": "HYG",
+     "qtyNeeded": 13,
+     "priority": "Medium"
+    },
+    {
+     "name": "Hair shampoo (650ml)",
+     "category": "HYG",
+     "qtyNeeded": 7,
+     "priority": "Medium"
+    },
+    {
+     "name": "Clorox bleach (2L / 4L)",
+     "category": "HYG",
+     "qtyNeeded": 6,
+     "priority": "High"
+    },
+    {
+     "name": "Toilet bowl cleaner (550ml)",
+     "category": "HYG",
+     "qtyNeeded": 9,
+     "priority": "Medium"
+    },
+    {
+     "name": "Softlan fabric softener (3L)",
+     "category": "HYG",
+     "qtyNeeded": 4,
+     "priority": "Low"
+    },
+    {
+     "name": "Kitchen tissue (6-roll pack)",
+     "category": "HYG",
+     "qtyNeeded": 8,
+     "priority": "Medium"
+    },
+    {
+     "name": "Aerosol spray (550ml)",
+     "category": "HYG",
+     "qtyNeeded": 6,
+     "priority": "Medium"
+    },
+    {
+     "name": "A4 paper (500 sheets)",
+     "category": "EDU",
+     "qtyNeeded": 9,
+     "priority": "Medium"
+    },
+    {
+     "name": "KN95 / KF94 face masks (box)",
+     "category": "MED",
+     "qtyNeeded": 6,
+     "priority": "Medium"
+    }
+   ]
+  }
+ ]
+}
