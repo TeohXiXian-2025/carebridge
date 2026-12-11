@@ -12,7 +12,7 @@ function createCareBridgeTestingForm() {
     'It evaluates the CareBridge prototype against our project objective: an average score of at least 8/10 for ' +
     'better resource matching, increased donation visibility and reduced administrative workload.\n\n' +
     'A team member will give you the app link and a few short tasks. Please try each task, then answer the questions. ' +
-    'It takes about 10–15 minutes. Your answers are anonymous unless you choose to give your name, and are only used to ' +
+    'It takes about 10–15 minutes. Your answers are anonymous and are only used to ' +
     'evaluate and improve the prototype. You can stop at any time.\n\n' +
     'Rating scale: 1 = strongly disagree, 10 = strongly agree.\n\n' +
     'App link: ' + APP_URL);
