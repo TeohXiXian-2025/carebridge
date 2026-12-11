@@ -29,12 +29,6 @@ function createCareBridgeTestingForm() {
   // ---------- Section 1: About you ----------
   form.addMultipleChoiceItem().setTitle('I agree to take part in this user test and for my anonymous answers to be used in the project report.')
     .setChoiceValues(['Yes, I agree']).setRequired(true);
-  form.addMultipleChoiceItem().setTitle('May we include a short clip or quote of your feedback in our project documentary video?')
-    .setHelpText('Optional. Saying no does not affect your test in any way.')
-    .setChoiceValues(['Yes, video and quote are fine', 'Quote only, no video', 'No']);
-  form.addTextItem().setTitle('Name or initials (optional)');
-  form.addTextItem().setTitle('Tester ID (given by the CareBridge team member)')
-    .setHelpText('For example D01 for donors or A01 for welfare home administrators.');
   form.addMultipleChoiceItem().setTitle('Age group')
     .setChoiceValues(['Below 18', '18–24', '25–34', '35–44', '45–54', '55 and above']).setRequired(true);
   form.addMultipleChoiceItem().setTitle('Which device did you use for the test?')
@@ -118,4 +112,19 @@ function createCareBridgeTestingForm() {
   Logger.log('Edit: ' + form.getEditUrl());
   Logger.log('Share: ' + form.getPublishedUrl());
   Logger.log('Responses: ' + sheet.getUrl());
+}
+
+// One-off fix (11 Dec 2026): remove the video-consent, name and tester ID questions from the already created form.
+function removeIntroQuestions() {
+  var drop = ['May we include a short clip', 'Name or initials', 'Tester ID'];
+  var form = FormApp.openById('1pmvFXRj8h82TkAJu3S92LXLprM2JgV7ujtIO73nr13s');
+  form.getItems().forEach(function (it) {
+    if (drop.some(function (d) { return it.getTitle().indexOf(d) === 0; })) form.deleteItem(it);
+  });
+  var sh = SpreadsheetApp.openById('1DtMdJCbC8NRi6UmcUGiLA9aAj5trnw3R7FEaGlPAQKE').getSheets()[0];
+  var head = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
+  for (var c = head.length; c >= 1; c--) {
+    if (drop.some(function (d) { return String(head[c - 1]).indexOf(d) === 0; })) sh.deleteColumn(c);
+  }
+  Logger.log(form.getItems().slice(0, 4).map(function (it) { return it.getTitle(); }).join(' | '));
 }
